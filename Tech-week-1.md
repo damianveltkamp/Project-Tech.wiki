@@ -29,4 +29,4 @@ Door deze groep aan de hand van hun interesses/kennis bedrijven voor te schotele
 * Gebruiker moet de mogelijkheid hebben om extra informatie over het bedrijf in te zien
 
 ### Wireframe
-![wireframe image](https://gist.github.com/damian1997/b5fab025189f38055749238ea0dc4d66#file-wireframe-jpg)
+![wireframe](https://user-images.githubusercontent.com/19706066/107222254-f8bda380-6a14-11eb-9bab-5c55abde4567.JPG)
