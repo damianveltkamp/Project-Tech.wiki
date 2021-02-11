@@ -12,3 +12,5 @@
 
 ## Js sketches
 ![login-sketch-js](https://user-images.githubusercontent.com/19706066/107638935-88ab5980-6c70-11eb-887c-b5988b0e2871.png)
+
+![register-sketch-js](https://user-images.githubusercontent.com/19706066/107639127-c3ad8d00-6c70-11eb-9510-efd41161ccee.png)
