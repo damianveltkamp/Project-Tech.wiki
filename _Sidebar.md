@@ -9,4 +9,4 @@
 - [Closure](https://github.com/damianveltkamp/Project-Tech/wiki/Frontend-Closure)
 
 # Backend
-- [Week 4](https://github.com/damian1997/Project-Tech/wiki/Backend-week-4)
+- [Database diagram](https://github.com/damian1997/Project-Tech/wiki/Database-diagram)
