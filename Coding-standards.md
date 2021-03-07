@@ -57,3 +57,17 @@ Om een default functie te importeren kan je het volgende doen.
 ```js
 import naamVanDefaultFunction from './path/to/module'
 ```
+
+
+### Arrow functions
+Waar mogelijk worden arrow functions gebruikt, dit zorgt ervoor dat je minder code hoeft te schrijven.
+```js
+// Voorbeeld van arrow function met meerdere variabelen
+app.use('/', (req, res) => {
+  // Logic hier
+})
+
+// Voorbeeld van arrow function met 1 variabel
+fetch('https://api.github.com/users/iemand')
+.then(response => res.json())
+```
