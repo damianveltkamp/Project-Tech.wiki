@@ -27,7 +27,7 @@ const welcomeObject = {
   welcome: 'hello'
 }
 
-const welcome = 'heeya'
+window.welcome = 'heeya'
 
 function welcomeFunction() {
   return this.welcome
