@@ -10,7 +10,8 @@ function myFunc(firstValue) {
   }
 }
 
-// Here we set the firstValue to 10 by calling the parent function myFunc, we can now execute the inner function with another value to add them together
+// Here we set the firstValue to 10 by calling the parent function myFunc,
+// we can now execute the inner function with another value to add them together
 const add10 = myFunc(10)
 
 // add10(20) logs 30
