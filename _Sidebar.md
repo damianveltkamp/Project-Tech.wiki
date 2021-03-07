@@ -10,3 +10,6 @@
 
 # Backend
 - [Database diagram](https://github.com/damian1997/Project-Tech/wiki/Database-diagram)
+
+# Team developer manual
+- [Coding standards](https://github.com/damianveltkamp/Project-Tech/wiki/Coding-standards)
