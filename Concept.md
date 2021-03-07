@@ -1,4 +1,3 @@
-## Concept
 Mijn concept voor een matching applicatie draait om het vinden van interessante stocks gebaseerd op interesses  van een gebruiker.
 
 ### Target audience
