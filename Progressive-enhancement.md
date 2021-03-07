@@ -14,4 +14,6 @@ Progressive enhancement in een notendop:
 ## Toegepaste enhancements
 In onderstaande gif is te zien hoe mijn applicatie werkt zonder css en javascript, vervolgens zet ik de css aan en daarna laat ik zien hoe mijn clientside javascript ervoor zorgt dat de errors zonder page refresh getoond worden.
 
+(![progressive-enhancement](https://user-images.githubusercontent.com/19706066/110242574-fccadb80-7f56-11eb-825a-7bf99df616af.gif)[https://user-images.githubusercontent.com/19706066/110242574-fccadb80-7f56-11eb-825a-7bf99df616af.gif]
+
 ![progressive-enhancement](https://user-images.githubusercontent.com/19706066/110242574-fccadb80-7f56-11eb-825a-7bf99df616af.gif)
