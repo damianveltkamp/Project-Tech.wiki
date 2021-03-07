@@ -12,4 +12,5 @@
 - [Database diagram](https://github.com/damian1997/Project-Tech/wiki/Database-diagram)
 
 # Team developer manual
+- [Project structure](https://github.com/damianveltkamp/Project-Tech/wiki/Project-structure)
 - [Coding standards](https://github.com/damianveltkamp/Project-Tech/wiki/Coding-standards)
