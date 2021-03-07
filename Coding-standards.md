@@ -69,5 +69,7 @@ app.use('/', (req, res) => {
 
 // Voorbeeld van arrow function met 1 variabel
 fetch('https://api.github.com/users/iemand')
-.then(response => res.json())
+.then(response => {
+  // Logic hier
+})
 ```
