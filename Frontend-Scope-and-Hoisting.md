@@ -129,3 +129,17 @@ function newFunc() {
 // welcome logs: hello
 console.log(welcome)
 ```
+
+## Hoisting
+Functies en variabelen in javascript worden gehoist, dit betekent dat declaraties "omhoog gehesen" worden naar het begin van de dichtstbijzijnde scope.
+Dit zorgt ervoor dat je een variabele al kan gebruiken voordat je die in je code gedeclareerd hebt.
+
+Voorbeeld:
+```js
+welcome = 'welcome'
+let welcome
+
+// Bevenstaande code wordt gelezen als
+let welcome
+welcome = 'welcome'
+```
