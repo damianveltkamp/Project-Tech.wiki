@@ -41,6 +41,6 @@ myFunc.call(welcomeObject)
 ```
 
 
-Bronnen:
+## Bronnen:
 
 [this - JavaScript | MDN. (2021, 19 februari). MDN. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
