@@ -143,3 +143,7 @@ let welcome
 let welcome
 welcome = 'welcome'
 ```
+
+## Bronnen
+[Arora, S. (2019, 1 april). Understanding Scope and Scope Chain in JavaScript - Bits and Pieces. Medium.](https://blog.bitsrc.io/understanding-scope-and-scope-chain-in-javascript-f6637978cf53)
+[Hoisting - Woordenlijst | MDN. (2019, 23 maart). MDN.](https://developer.mozilla.org/nl/docs/Glossary/Hoisting)
