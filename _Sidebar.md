@@ -1,5 +1,6 @@
 # Tech
 - [Concept](https://github.com/damian1997/Project-Tech/wiki/Concept)
+- [Git strategy](https://github.com/damianveltkamp/Project-Tech/wiki/Git-strategy)
 
 # Frontend
 - [Code plan](https://github.com/damian1997/Project-Tech/wiki/Frontend-week-2)
