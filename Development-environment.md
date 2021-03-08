@@ -22,5 +22,7 @@ My setup is pretty hard to explain but this is a list of stuff that I have imple
 ### Dotfiles
 
 [nvim setup](https://github.com/damianveltkamp/dotfiles/tree/master/nvim)
+
 [zsh setup](https://github.com/damianveltkamp/dotfiles/blob/master/zsh/zshrc.sh)
+
 [tmux setup](https://github.com/damianveltkamp/dotfiles/blob/master/tmux/tmux.conf)
