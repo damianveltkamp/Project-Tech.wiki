@@ -19,3 +19,37 @@ The main tool I use is:
 [Vim fugitive](https://github.com/tpope/vim-fugitive)
 
 This tool allows me to quickly commit and push from within neovim.
+
+### Git aliases
+
+I also have some git alliases setup:
+
+```
+[alias]
+  s = status
+  crb = "!f() { git checkout -b "release/$1"; }; f"
+  cfb = "!f() { git checkout -b "feature/$1"; }; f"
+  cbb = "!f() { git checkout -b "bug/$1"; }; f"
+  su = "!f() { git rev-parse --abbrev-ref HEAD | xargs git push -u "origin "; }; f"
+  ulb = "!f() { git rev-parse --abbrev-ref HEAD | xargs git pull "origin "; }; f"
+```
+
+#### git s
+
+Returns git status
+
+#### git crb
+
+Creates a release branch
+
+#### git cfb
+
+Creates a feature branch
+
+#### git cbb
+
+Creates a bug branch
+
+### git su
+
+Pushes changes to the remote and sets a upstream so I can do :Git push from neovim
