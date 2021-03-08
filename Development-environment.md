@@ -29,4 +29,8 @@ My setup is pretty hard to explain but this is a list of stuff that I have imple
 
 ### Setup in action
 
+Quick preview of how it looks
+
+[Full screen vid here](https://user-images.githubusercontent.com/19706066/110340861-02ddbc80-802a-11eb-8f45-37018a45f8e4.gif)
+
 ![setup](https://user-images.githubusercontent.com/19706066/110340861-02ddbc80-802a-11eb-8f45-37018a45f8e4.gif)
