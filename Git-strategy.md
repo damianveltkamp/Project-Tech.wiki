@@ -15,6 +15,7 @@ When im done developing a feature I will be making a pull request to master and 
 
 I will be using some git tooling and integrate that into my neovim environment.
 The main tool I use is:
+
 [Vim fugitive](https://github.com/tpope/vim-fugitive)
 
 This tool allows me to quickly commit and push from within neovim.
