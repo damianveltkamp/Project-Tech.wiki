@@ -15,6 +15,30 @@ De volgende gegeven had ik nodig voordat ik mijn app kon deployen:
 
 Na mijn deployment van mn redis databse heb ik deze gegeven verzameld en ben ik aan de slag gegaan met het deployen van mijn app.
 
+### Redis gotcha's
+
+Een paar dingen die verschrikkelijk mis gingen met de redis implementatie:
+
+Niet weten dat er een verschill is tussen connection string voor lokaal gebruik en gebruik over ssh
+
+```
+// Lokaal gebruik
+redis://${process.env.REDIS_USER}:${process.env.REDIS_PASS}@${process.env.REDIS_HOST}:${redisPort}
+
+// Gebruik over SSH
+rediss://${process.env.REDIS_USER}:${process.env.REDIS_PASS}@${process.env.REDIS_HOST}:${redisPort}
+```
+
+Niet weten dat je een empty TLS object moet mee sturen aan de createClient functie van mn npm redis package
+
+```
+// Dit werkt
+redis.createClient(redisString, {tls: {}})
+
+// Dit werkt niet
+redis.createClient(redisString)
+```
+
 ### Deployen van de app
 
 Voordat ik mijn app kon deployen moest ik een build command schrijven die mijn sass en js compiled:
