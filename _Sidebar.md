@@ -2,6 +2,7 @@
 - [Concept](https://github.com/damian1997/Project-Tech/wiki/Concept)
 - [Git strategy](https://github.com/damianveltkamp/Project-Tech/wiki/Git-strategy)
 - [Development environment](https://github.com/damianveltkamp/Project-Tech/wiki/Development-environment)
+- [Deploying strategy](https://github.com/damianveltkamp/Project-Tech/wiki/Deploying)
 
 # Frontend
 - [Code plan](https://github.com/damian1997/Project-Tech/wiki/Frontend-week-2)
